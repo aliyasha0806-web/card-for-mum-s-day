@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём матери, мамочка!</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: linear-gradient(160deg, #ffe4ee 0%, #fff7e6 45%, #ffd9e8 100%);
+    min-height: 100vh;
+    color: #5a2a3a;
+    overflow-x: hidden;
+  }
+
+  /* фоновые сердечки, летящие сверху */
+  .heart {
+    position: fixed;
+    top: -40px;
+    font-size: 24px;
+    animation: fall linear infinite;
+    opacity: 0.7;
+    z-index: 1;
+    pointer-events: none;
+  }
+  @keyframes fall {
+    to { transform: translateY(115vh) rotate(360deg); }
+  }
+
+  /* сердечки-сюрприз от кнопки */
+  .boom-heart {
+    position: fixed;
+    font-size: 28px;
+    z-index: 10;
+    pointer-events: none;
+    animation: boom 1.6s ease-out forwards;
+  }
+  @keyframes boom {
+    to { transform: translate(var(--dx), -90vh) rotate(var(--rot)); opacity: 0; }
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .top { text-align: center; margin-bottom: 48px; }
+
+  .top .small {
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c26a8d;
+  }
+
+  h1 {
+    font-size: 46px;
+    margin: 14px 0;
+    color: #a3325c;
+    text-shadow: 2px 2px 0 #fff;
+  }
+
+  .top p {
+    font-size: 19px;
+    font-style: italic;
+    color: #7a4055;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.88);
+    border-radius: 24px;
+    padding: 44px 36px;
+    box-shadow: 0 12px 40px rgba(163, 50, 92, 0.18);
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .card h2 {
+    color: #a3325c;
+    font-size: 27px;
+    margin-bottom: 18px;
+  }
+
+  .card p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  .poem { font-style: italic; color: #8a4a60; }
+
+  .big-heart {
+    font-size: 60px;
+    display: inline-block;
+    animation: beat 1.2s ease-in-out infinite;
+  }
+  @keyframes beat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.15); }
+    40% { transform: scale(1); }
+  }
+
+  /* блок про отдых и увлечения */
+  .hobby {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+
+  .hobby-item {
+    background: #ffe9f1;
+    border-radius: 18px;
+    padding: 16px 20px;
+    font-size: 17px;
+    color: #a3325c;
+    transition: transform 0.3s;
+  }
+  .hobby-item:hover { transform: scale(1.07) rotate(-2deg); }
+
+  /* кнопка-сюрприз */
+  .surprise {
+    display: block;
+    margin: 0 auto;
+    padding: 18px 42px;
+    font-family: inherit;
+    font-size: 20px;
+    color: #fff;
+    background: linear-gradient(135deg, #e9639b, #c14e86);
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(163, 50, 92, 0.35);
+    transition: transform 0.2s;
+  }
+  .surprise:hover { transform: scale(1.05); }
+  .surprise:active { transform: scale(0.96); }
+
+  .hint {
+    text-align: center;
+    font-size: 15px;
+    color: #b0768c;
+    margin-top: 12px;
+  }
+
+  .sign {
+    text-align: center;
+    font-size: 18px;
+    color: #a3325c;
+    padding-bottom: 36px;
+  }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 32px; }
+    .card { padding: 30px 20px; }
+    .card h2 { font-size: 22px; }
+    .card p { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- летящие сердечки -->
+<div class="heart" style="left: 5%;  animation-duration: 7s;">💗</div>
+<div class="heart" style="left: 20%; animation-duration: 9s;  animation-delay: 1s;">🌸</div>
+<div class="heart" style="left: 40%; animation-duration: 6s;  animation-delay: 2s;">💗</div>
+<div class="heart" style="left: 60%; animation-duration: 8s;  animation-delay: 0.5s;">🌷</div>
+<div class="heart" style="left: 80%; animation-duration: 7s;  animation-delay: 1.5s;">💗</div>
+<div class="heart" style="left: 92%; animation-duration: 10s; animation-delay: 3s;">🌸</div>
+
+<div class="container">
+
+  <div class="top">
+    <div class="small">Последнее воскресенье ноября</div>
+    <h1>С Днём матери, мамочка!</h1>
+    <p>Этот сайт я сделала только для тебя 💕</p>
+  </div>
+
+  <div class="card">
+    <span class="big-heart">💖</span>
+    <h2>Мама, я тебя очень люблю!</h2>
+    <p>Спасибо тебе за то, что ты всегда рядом:
+    за тёплые обнимашки, за вкусные ужины,
+    за твою заботу и за улыбку,
+    от которой любой день становится светлее.</p>
+    <p>Ты — самая добрая, самая красивая
+    и самая лучшая мама на свете!</p>
+  </div>
+
+  <div class="card">
+    <h2 class="poem">Стихотворение для тебя</h2>
+    <p class="poem">
+      Мама — нежное дыханье,<br>
+      Мама — тёплый вечер летний,<br>
+      Мама — лучшее признанье,<br>
+      Самое на свете доброе!
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Твоё любимое время ☕</h2>
+    <p>Мамочка, ты заслуживаешь отдыха —
+    пусть этот день будет только твоим!</p>
+    <div class="hobby">
+      <div class="hobby-item">🎧 Уютные аудиокниги</div>
+      <div class="hobby-item">🎬 Любимые фильмы</div>
+      <div class="hobby-item">😌 Приятный отдых</div>
+    </div>
+  </div>
+
+  <button class="surprise" onclick="boom()">🎁 Открыть сюрприз</button>
+  <div class="hint">Нажми — и увидишь, как много я тебя люблю</div>
+
+  <div class="sign">
+    — С любовью, твоя дочка 🌸<br>
+    29 ноября 2026 года
+  </div>
+
+</div>
+
+<script>
+  function boom() {
+    const hearts = ['💗', '💖', '🌸', '💕', '🌷', '❤️', '🌺'];
+    for (let i = 0; i < 24; i++) {
+      const h = document.createElement('div');
+      h.className = 'boom-heart';
+      h.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+      h.style.left = 50 + (Math.random() * 20 - 10) + '%';
+      h.style.bottom = '12%';
+      h.style.fontSize = 18 + Math.random() * 26 + 'px';
+      h.style.setProperty('--dx', (Math.random() * 40 - 20) + 'vw');
+      h.style.setProperty('--rot', (Math.random() * 720 - 360) + 'deg');
+      h.style.animationDelay = (Math.random() * 0.4) + 's';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 2200);
+    }
+  }
+</script>
+
+</body>
+</html>
